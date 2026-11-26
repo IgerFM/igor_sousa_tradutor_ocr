@@ -83,3 +83,7 @@
 #NOTE - Agora iremos trabalhar com a modularização, onde criamos as partes fixas do site dentro do "base.html", sendo essas as
 
 #ANCHOR - O comando "shift" + "alt" + "f" faz com que as quebras de linha sejam feitas em um codigo que esta todo bagunçado
+
+#SECTION - 26/11/26
+
+#NOTE - o "https://pythoninstitute.org/" tem um certificado de extrema confiabilidade
