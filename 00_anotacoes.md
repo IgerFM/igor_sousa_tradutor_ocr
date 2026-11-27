@@ -87,3 +87,5 @@
 #SECTION - 26/11/26
 
 #NOTE - o "https://pythoninstitute.org/" tem um certificado de extrema confiabilidade
+
+#NOTE - Teserract é uma otima biblioteca de OCR
